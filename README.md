@@ -16,9 +16,9 @@ I am a fourth-year Informatics Engineering student interested in building practi
 
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
-| [Library Management API](https://github.com/alndafm03/PRO-1) | Library backend covering book sales, borrowing, seat reservations, role-based access, and payment workflows. | Laravel, MySQL, Stripe |
-| [Mihbar — محبر](https://github.com/alndafm03/article-platform) | An Arabic publishing platform with an editorial workflow and a reading-focused interface. | Laravel, Blade, CSS, JavaScript |
-| [ReelGuard](https://github.com/alndafm03/reelguad03) | An Android project exploring digital wellbeing through configurable limits on short-form video consumption. | Kotlin, Android SDK |
+| [Library Management API](https://github.com/alndafm03/library-management-api) | Library backend covering book sales, borrowing, seat reservations, role-based access, and payment workflows. | Laravel, MySQL, Stripe |
+| [Mihbar — محبر](https://github.com/alndafm03/mihbar) | An Arabic publishing platform with an editorial workflow and a reading-focused interface. | Laravel, Blade, CSS, JavaScript |
+| [ReelGuard](https://github.com/alndafm03/reelguard) | An Android project exploring digital wellbeing through configurable limits on short-form video consumption. | Kotlin, Android SDK |
 
 ## Learning and research interests
 
