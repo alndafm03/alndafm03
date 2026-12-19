@@ -1,5 +1,7 @@
 # Mohammed Alnadaf
 
+[**Portfolio · معرض الأعمال ↗**](https://alndafm03.github.io/alndafm03/)
+
 **Informatics Engineering Student · Software Development · AI Enthusiast**
 
 I am a fourth-year Informatics Engineering student interested in building practical software solutions, developing backend systems, and exploring artificial intelligence. My projects include REST APIs, Arabic web platforms, and Android applications.
